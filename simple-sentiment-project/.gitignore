@@ -1,0 +1,35 @@
+# Dataset (too large for GitHub)
+Reviews.csv
+*.csv
+
+# Model files (can be regenerated)
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+visualizations/
+*.log
